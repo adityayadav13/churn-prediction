@@ -4,3 +4,6 @@ streamlit
 pydantic
 PyJWT
 requests
+joblib
+scikit-learn
+numpy
